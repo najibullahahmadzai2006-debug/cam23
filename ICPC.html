@@ -1,0 +1,59 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        display: flex;
+        padding-top: 5rem;
+        flex-direction: column;
+        gap: 10px;
+        justify-self: center;
+        align-items: center;
+      }
+      .a {
+        border: 4px rgb(0, 0, 0) solid;
+        padding: 1rem 10rem;
+        border-radius: 10px;
+      }
+      button {
+        background-color: aqua;
+        padding: 0.5rem 8rem;
+        border-radius: 10px;
+      }
+      button:hover {
+        background-color: rgb(0, 220, 220);
+      }
+      button:active {
+        padding: 0.4rem 7.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <input class="a" type="text" />
+      <button class="btn">🆗</button>
+    </div>
+  </body>
+  <script src="ICPC.js"></script>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>camera test</h2>
+    <video autoplay plasinline width="300" height="220"></video>
+    <script>
+      navigator.mediaDevices
+        .getUserMedia({ video: true })
+        .then((Stream) => (document.querySelector("video").srcObject = Stream))
+        .catch(() => alert("denies"));
+    </script>
+  </body>
+</html>
